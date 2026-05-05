@@ -1,0 +1,2 @@
+logs/app.log:2:ERROR Something failed
+logs/app.log:4:ERROR Another issue
